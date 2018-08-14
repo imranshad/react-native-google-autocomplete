@@ -13,8 +13,8 @@
   ],
   "license": "MIT",
   "scripts": {
-    "start": "cross-env NODE_ENV=development tsc-watch  --onSuccess \"rollup -c\"",
-    "build": "tsc && cross-env NODE_ENV=production rollup -c && cross-env NODE_ENV=development rollup -c && rimraf compiled"
+    "start": "node init && cross-env NODE_ENV=development tsc-watch  --onSuccess \"rollup -c\"",
+    "build": "node init && tsc && cross-env NODE_ENV=production rollup -c && cross-env NODE_ENV=development rollup -c && rimraf compiled"
   },
   "peerDependencies": {
     "react": ">=15"
